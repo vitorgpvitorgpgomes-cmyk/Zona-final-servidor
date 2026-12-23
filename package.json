@@ -1,0 +1,1 @@
+{"description":"Servidor online do ZONA FINAL (sala por codigo, WebSocket, sem dependencias)","engines":{"node":">=18"},"main":"servidor.js","name":"zona-final-servidor","scripts":{"start":"node servidor.js","test":"node teste.js"},"version":"2.4.0"}
